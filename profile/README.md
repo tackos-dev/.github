@@ -1,7 +1,5 @@
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://tackos.dev/logo-dark-512.png"><img src="https://tackos.dev/logo-512.png" width="96" height="96" alt="The tackOS logo: three layers pinned together"></picture></p>
-
-# tackOS
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="https://tackos.dev/lockup-dark.png"><img src="https://tackos.dev/lockup.png" width="320" alt="tackOS"></picture></h1>
 
 **Compose your agent setup, machine by machine.** For Claude Code and opencode.
 
